@@ -1,4 +1,4 @@
 ﻿timestamp,filename,provider,status,response_time_seconds,input_tokens,output_tokens,free_tier_actual_cost_usd,paid_tier_equivalent_cost_usd
-2026-12-11T20:19:33+02:00,logariasmos_3.pdf,Protergia,confirmed_demo,1.2244,2155,129,0.0,0.000969
-2026-12-11T20:18:45+02:00,logariasmos_2.pdf,NRG,confirmed_demo,1.2822,1623,116,0.0,0.0007769
-2026-12-11T20:16:52+02:00,logariasmos_1.pdf,ΔΕΗ,confirmed_demo,8.0824,1623,115,0.0,0.0007744
+2026-12-12T13:38:00+02:00,logariasmos_1.pdf,ΔΕΗ,measured,1.3866,1623,115,0.0,0.0007744
+2026-12-12T13:38:00+02:00,logariasmos_2.pdf,nrg,measured,1.4153,1623,116,0.0,0.0007769
+2026-12-12T13:38:00+02:00,logariasmos_3.pdf,Protergia,measured,1.5646,2155,129,0.0,0.000969
