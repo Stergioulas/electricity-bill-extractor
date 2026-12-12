@@ -1,32 +1,31 @@
 {
   "file": "logariasmos_2.pdf",
-  "provider": "NRG",
+  "provider": "nrg",
   "model": "gemini-3.5-flash-lite",
-  "timestamp": "2026-12-11T20:18:45+02:00",
-  "status": "confirmed_demo",
-  "response_time_seconds": 1.2822,
+  "timestamp": "2026-12-12T13:38:00+02:00",
+  "status": "measured",
+  "response_time_seconds": 1.4153,
   "input_tokens": 1623,
   "output_tokens": 116,
-  "free_tier_actual_cost_usd": 0.0,
-  "free_tier_actual_cost_eur": 0.0,
+  "free_tier_actual_cost_usd": 0,
+  "free_tier_actual_cost_eur": 0,
   "paid_tier_equivalent_cost_usd": 0.0007769,
-  "paid_tier_equivalent_cost_eur": 0.000714748,
+  "paid_tier_equivalent_cost_eur": 0.00071475,
   "paid_tier_rates_usd_per_million_tokens": {
     "input": 0.3,
     "output": 2.5
   },
-  "cost_calculation_usd": "((1623 × 0.3) + (116 × 2.5)) / 1,000,000 = $0.0007769000",
-  "cost_calculation_eur": "$0.0007769000 × 0.92 = €0.0007147480",
+  "usd_to_eur_assumption": 0.92,
   "extracted_fields": {
     "full_name": "ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ",
     "street_address": "ΣΜΥΡΝΗΣ 22",
     "postal_code": "13561",
     "city_or_area": "ΑΓ. ΑΝΑΡΓΥΡΟΙ",
     "supply_number": "1-07214837-09",
-    "provider": "NRG",
-    "field_notes": [
-      "Στον λογαριασμό εμφανίζεται επίσης διεύθυνση πελάτη/αλληλογραφίας ΣΜΥΡΝΗΣ 14. Για τη συγκεκριμένη παροχή χρησιμοποιήθηκε η διεύθυνση μετρητή ΣΜΥΡΝΗΣ 22."
-    ]
+    "provider": "nrg",
+    "field_notes": []
   },
-  "metrics_source": "User-provided exported CSV from final app runs; fields from confirmed JSON screenshots."
+  "response_id": "GjIda4eHOpy1vdIP5cX3yAY",
+  "metrics_status": "measured_from_live_api_call",
+  "pricing_note": "Free Tier actual API charge is $0 while within free-tier eligibility/limits; paid-tier equivalent is calculated at published Standard rates."
 }
