@@ -201,8 +201,8 @@ if result:
 
     st.divider()
     st.markdown('<div class="section-label">02 · Έλεγχος και διόρθωση</div>', unsafe_allow_html=True)
-    provider = html.escape(str(data.get("provider") or "Δεν αναγνωρίστηκε"))
-    st.markdown(f'<span class="step-pill">Αναγνωρισμένος πάροχος: {provider}</span>', unsafe_allow_html=True)
+    recognized_provider = html.escape(str(data.get("provider") or "Δεν αναγνωρίστηκε"))
+    st.markdown(f'<span class="step-pill">Πάροχος που αναγνώρισε το AI: {recognized_provider}</span>', unsafe_allow_html=True)
     st.caption("Επιβεβαιώστε ότι η διεύθυνση αφορά την παροχή/τον μετρητή και όχι διαφορετική διεύθυνση αλληλογραφίας.")
 
     suffix = st.session_state.get("current_file_signature", "default")[:10]
@@ -235,6 +235,12 @@ if result:
                 value=data.get("supply_number") or "",
                 key=f"supply_{suffix}",
             )
+            provider = st.text_input(
+                "Πάροχος",
+                value=data.get("provider") or "",
+                key=f"provider_{suffix}",
+                help="Μπορείτε να διορθώσετε τον πάροχο που αναγνώρισε το AI.",
+            )
             st.markdown('<div class="small-note">Ο αριθμός παροχής διατηρείται ως κείμενο, ώστε να μη χαθούν παύλες, κενά ή αρχικά μηδενικά.</div>', unsafe_allow_html=True)
         confirmed = st.checkbox(
             "Έλεγξα τα στοιχεία με το πρωτότυπο έγγραφο.",
@@ -247,6 +253,8 @@ if result:
         )
 
     if submitted:
+        # A previous successful confirmation must not survive a new invalid submission.
+        st.session_state.pop("confirmed_data", None)
         if not confirmed:
             st.warning("Απαιτείται επιβεβαίωση ελέγχου πριν από την υποβολή.")
         elif not all([full_name.strip(), address.strip(), postal_code.strip(), city.strip(), supply_number.strip()]):
@@ -264,7 +272,7 @@ if result:
                     "postal_code": postal_code.strip(),
                     "city_or_area": city.strip(),
                     "supply_number": supply_number.strip(),
-                    "provider": data.get("provider"),
+                    "provider": provider.strip() or None,
                 }
 
     confirmed_data = st.session_state.get("confirmed_data")
