@@ -135,3 +135,19 @@ python benchmark.py
 - Gemini API pricing: https://ai.google.dev/gemini-api/docs/pricing
 - Google Gen AI Python SDK: https://googleapis.github.io/python-genai/
 - Google AI Studio API keys: https://aistudio.google.com/apikey
+
+
+## Application Screenshots
+
+### 1. Upload Electricity Bill
+![Upload Electricity Bill](docs/screenshots/01-upload.png)
+
+### 2. Data Extraction & Human Review
+![Data Extraction](docs/screenshots/02-data-extraction.png)
+
+### 3. Confirmed JSON Output
+![JSON Output](docs/screenshots/03-json-output.png)
+
+### 4. Benchmark Metrics & History
+![Benchmark History](docs/screenshots/04-benchmark-history.png)
+
