@@ -1,0 +1,111 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "benchmark_date": "2026-12-11",
+  "pricing_tier": "Standard paid-tier equivalent",
+  "input_price_usd_per_1m_tokens": 0.3,
+  "output_price_usd_per_1m_tokens": 2.5,
+  "usd_to_eur_assumption": 0.92,
+  "fx_note": "Indicative conversion assumption inherited from the project configuration; replace with a dated ECB/reference rate if exact EUR reporting is required.",
+  "results": [
+    {
+      "file": "logariasmos_1.pdf",
+      "provider": "ΔΕΗ",
+      "model": "gemini-3.5-flash-lite",
+      "timestamp": "2026-12-11T20:16:52+02:00",
+      "status": "confirmed_demo",
+      "response_time_seconds": 8.0824,
+      "input_tokens": 1623,
+      "output_tokens": 115,
+      "free_tier_actual_cost_usd": 0.0,
+      "free_tier_actual_cost_eur": 0.0,
+      "paid_tier_equivalent_cost_usd": 0.0007744,
+      "paid_tier_equivalent_cost_eur": 0.000712448,
+      "paid_tier_rates_usd_per_million_tokens": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "cost_calculation_usd": "((1623 × 0.3) + (115 × 2.5)) / 1,000,000 = $0.0007744000",
+      "cost_calculation_eur": "$0.0007744000 × 0.92 = €0.0007124480",
+      "extracted_fields": {
+        "full_name": "ΠΑΠΑΔΑΚΗΣ ΝΙΚΟΛΑΟΣ",
+        "street_address": "ΛΕΥΚΑΔΟΣ 27",
+        "postal_code": "113 62",
+        "city_or_area": "ΑΘΗΝΑ",
+        "supply_number": "1 00527419-03 6",
+        "provider": "ΔΕΗ",
+        "field_notes": []
+      },
+      "metrics_source": "User-provided exported CSV from final app runs; fields from confirmed JSON screenshots."
+    },
+    {
+      "file": "logariasmos_2.pdf",
+      "provider": "NRG",
+      "model": "gemini-3.5-flash-lite",
+      "timestamp": "2026-12-11T20:18:45+02:00",
+      "status": "confirmed_demo",
+      "response_time_seconds": 1.2822,
+      "input_tokens": 1623,
+      "output_tokens": 116,
+      "free_tier_actual_cost_usd": 0.0,
+      "free_tier_actual_cost_eur": 0.0,
+      "paid_tier_equivalent_cost_usd": 0.0007769,
+      "paid_tier_equivalent_cost_eur": 0.000714748,
+      "paid_tier_rates_usd_per_million_tokens": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "cost_calculation_usd": "((1623 × 0.3) + (116 × 2.5)) / 1,000,000 = $0.0007769000",
+      "cost_calculation_eur": "$0.0007769000 × 0.92 = €0.0007147480",
+      "extracted_fields": {
+        "full_name": "ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ",
+        "street_address": "ΣΜΥΡΝΗΣ 22",
+        "postal_code": "13561",
+        "city_or_area": "ΑΓ. ΑΝΑΡΓΥΡΟΙ",
+        "supply_number": "1-07214837-09",
+        "provider": "NRG",
+        "field_notes": [
+          "Στον λογαριασμό εμφανίζεται επίσης διεύθυνση πελάτη/αλληλογραφίας ΣΜΥΡΝΗΣ 14. Για τη συγκεκριμένη παροχή χρησιμοποιήθηκε η διεύθυνση μετρητή ΣΜΥΡΝΗΣ 22."
+        ]
+      },
+      "metrics_source": "User-provided exported CSV from final app runs; fields from confirmed JSON screenshots."
+    },
+    {
+      "file": "logariasmos_3.pdf",
+      "provider": "Protergia",
+      "model": "gemini-3.5-flash-lite",
+      "timestamp": "2026-12-11T20:19:33+02:00",
+      "status": "confirmed_demo",
+      "response_time_seconds": 1.2244,
+      "input_tokens": 2155,
+      "output_tokens": 129,
+      "free_tier_actual_cost_usd": 0.0,
+      "free_tier_actual_cost_eur": 0.0,
+      "paid_tier_equivalent_cost_usd": 0.000969,
+      "paid_tier_equivalent_cost_eur": 0.00089148,
+      "paid_tier_rates_usd_per_million_tokens": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "cost_calculation_usd": "((2155 × 0.3) + (129 × 2.5)) / 1,000,000 = $0.0009690000",
+      "cost_calculation_eur": "$0.0009690000 × 0.92 = €0.0008914800",
+      "extracted_fields": {
+        "full_name": "ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ-ΚΩΝΣΤΑΝΤΙΝΟΣ",
+        "street_address": "ΜΑΚΕΔΟΝΙΑΣ 41",
+        "postal_code": "55134",
+        "city_or_area": "ΚΑΛΑΜΑΡΙΑ",
+        "supply_number": "221849307-02 5",
+        "provider": "Protergia",
+        "field_notes": []
+      },
+      "metrics_source": "User-provided exported CSV from final app runs; fields from confirmed JSON screenshots."
+    }
+  ],
+  "totals": {
+    "response_time_average_seconds": 3.5297,
+    "input_tokens": 5401,
+    "output_tokens": 360,
+    "paid_tier_equivalent_cost_usd": 0.0025203,
+    "paid_tier_equivalent_cost_eur": 0.002318676,
+    "free_tier_actual_cost_usd": 0.0
+  }
+}
