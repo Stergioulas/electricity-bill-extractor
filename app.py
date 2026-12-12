@@ -283,7 +283,7 @@ if result:
             history_entry = {
                 "timestamp": datetime.now().astimezone().isoformat(timespec="seconds"),
                 "filename": st.session_state.get("source_name", uploaded.name),
-                "provider": data.get("provider") or "Άγνωστος",
+                "provider": confirmed_data.get("provider") or "Άγνωστος",
                 "status": "confirmed_demo",
                 "response_time_seconds": result["response_time_seconds"],
                 "input_tokens": input_tokens,
