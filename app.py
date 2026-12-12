@@ -246,7 +246,7 @@ if result:
             use_container_width=True,
         )
 
-    if submitted:
+        if submitted:
         if not confirmed:
             st.warning("Απαιτείται επιβεβαίωση ελέγχου πριν από την υποβολή.")
         elif not all([full_name.strip(), address.strip(), postal_code.strip(), city.strip(), supply_number.strip()]):
@@ -257,16 +257,15 @@ if result:
                 st.warning("Πριν από την επιβεβαίωση, ελέγξτε τα παρακάτω:")
                 for issue in validation_issues:
                     st.write(f"• {issue}")
-   else:
-    st.session_state["confirmed_data"] = {
-        "full_name": full_name.strip(),
-        "street_address": address.strip(),
-        "postal_code": postal_code.strip(),
-        "city_or_area": city.strip(),
-        "supply_number": supply_number.strip(),
-        "provider": data.get("provider"),
-    }
-
+            else:
+                st.session_state["confirmed_data"] = {
+                    "full_name": full_name.strip(),
+                    "street_address": address.strip(),
+                    "postal_code": postal_code.strip(),
+                    "city_or_area": city.strip(),
+                    "supply_number": supply_number.strip(),
+                    "provider": data.get("provider"),
+                }
 
     confirmed_data = st.session_state.get("confirmed_data")
     if confirmed_data:
